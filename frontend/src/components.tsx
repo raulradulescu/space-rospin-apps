@@ -30,7 +30,24 @@ export function RegionMap({ region }: { region: Region }) {
     map.current.fitBounds(bounds, { padding: [60, 60], maxZoom: 13 })
   }, [region])
 
-  return <div ref={element} className="map" role="img" aria-label={`Satellite map of ${region.name}`} />
+  return (
+    <div className="map-wrap">
+      <div ref={element} className="map" role="img" aria-label={`Satellite map of ${region.name}`} />
+      <NdviLegend />
+    </div>
+  )
+}
+
+/** Small NDVI colour key over the map, built from the same bands as the chart. */
+function NdviLegend() {
+  return (
+    <div className="map-legend" aria-label="NDVI colour scale">
+      <strong>NDVI</strong>
+      {BANDS.map((b) => (
+        <div key={b.label}><i style={{ background: b.color }} />{b.from.toFixed(1)}–{b.to.toFixed(1)} {b.label}</div>
+      ))}
+    </div>
+  )
 }
 
 const BANDS = [
