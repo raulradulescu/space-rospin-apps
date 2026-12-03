@@ -116,5 +116,32 @@
       "ndvi": 0.393,
       "cloud_cover": 0.9
     }
+  ],
+  "cluj-napoca": [
+    {
+      "date": "2026-09-19",
+      "ndvi": 0.415,
+      "cloud_cover": 25.6
+    },
+    {
+      "date": "2026-10-01",
+      "ndvi": 0.449,
+      "cloud_cover": 12.3
+    },
+    {
+      "date": "2026-10-14",
+      "ndvi": 0.408,
+      "cloud_cover": 11.3
+    },
+    {
+      "date": "2026-11-06",
+      "ndvi": 0.284,
+      "cloud_cover": 22.7
+    },
+    {
+      "date": "2026-12-01",
+      "ndvi": 0.306,
+      "cloud_cover": 15.1
+    }
   ]
 }
